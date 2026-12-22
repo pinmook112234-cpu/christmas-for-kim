@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Merry Christmas To.Kim 🎄</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         เอฟเฟกต์ตกแต่งเว็บไซต์
+    ====================================== -->
+
+    <!-- ไฟประดับ -->
+    <div class="christmas-lights" aria-hidden="true"></div>
+
+    <!-- หิมะตก -->
+    <div class="snow-container" aria-hidden="true"></div>
+
+    <!-- ดาวกระจาย -->
+    <div class="particles" aria-hidden="true"></div>
+
+
+    <main class="christmas-page">
+
+
+        <!-- =====================================
+             หน้า 1 : กรอกรหัสลับ
+        ====================================== -->
+
+        <section class="scene active" id="scene-password">
+
+            <header class="heading">
+
+                <p class="subtitle">
+                    ✦ A LITTLE CHRISTMAS GIFT ✦
+                </p>
+
+                <h1>
+                    มีของขวัญคริสต์มาส<br>
+                    ส่งถึงคุณ 🎄
+                </h1>
+
+                <p class="description">
+                    แต่ก่อนจะเปิดของขวัญ
+                    ต้องใส่รหัสลับก่อนนะ
+                </p>
+
+            </header>
+
+
+            <div class="decorations">
+
+                <div class="tree">🎄</div>
+
+                <div class="gift-box">
+
+                    <span class="bow">
+                        <span></span>
+                        <span></span>
+                    </span>
+
+                    <span class="gift-body"></span>
+                    <span class="gift-lid"></span>
+                    <span class="ribbon-vertical"></span>
+                    <span class="ribbon-horizontal"></span>
+
+                </div>
+
+                <div class="santa">🎅</div>
+
+            </div>
+
+
+            <div class="password-card">
+
+                <div class="star-badge">★</div>
+
+                <h2>รหัสลับ 6 หลัก</h2>
+
+                <div class="password-inputs">
+
+                    <input type="text"
+                           inputmode="numeric"
+                           maxlength="1"
+                           aria-label="รหัสหลักที่ 1">
+
+                    <input type="text"
+                           inputmode="numeric"
+                           maxlength="1"
+                           aria-label="รหัสหลักที่ 2">
+
+                    <input type="text"
+                           inputmode="numeric"
+                           maxlength="1"
+                           aria-label="รหัสหลักที่ 3">
+
+                    <input type="text"
+                           inputmode="numeric"
+                           maxlength="1"
+                           aria-label="รหัสหลักที่ 4">
+
+                    <input type="text"
+                           inputmode="numeric"
+                           maxlength="1"
+                           aria-label="รหัสหลักที่ 5">
+
+                    <input type="text"
+                           inputmode="numeric"
+                           maxlength="1"
+                           aria-label="รหัสหลักที่ 6">
+
+                </div>
+
+
+                <button id="unlock-btn"
+                        class="main-button"
+                        type="button">
+
+                    ปลดล็อกของขวัญ 🎁
+
+                </button>
+
+
+                <p id="error-message"
+                   aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             หน้า 2 : เปิดกล่องของขวัญ
+        ====================================== -->
+
+        <section class="scene" id="scene-gift">
+
+            <header class="heading">
+
+                <p class="subtitle">
+                    ✦ A SPECIAL GIFT FOR YOU ✦
+                </p>
+
+                <h1>
+                    ซานต้ามีของขวัญมาฝาก! 🎅
+                </h1>
+
+                <p class="description">
+                    ของขวัญชิ้นนี้เตรียมไว้ให้คุณโดยเฉพาะ
+                </p>
+
+            </header>
+
+
+            <div class="decorations">
+
+                <div class="tree">🎄</div>
+
+
+                <button class="gift-box"
+                        id="open-gift"
+                        type="button"
+                        aria-label="เปิดกล่องของขวัญ">
+
+                    <span class="bow">
+                        <span></span>
+                        <span></span>
+                    </span>
+
+                    <span class="gift-body"></span>
+                    <span class="gift-lid"></span>
+                    <span class="ribbon-vertical"></span>
+                    <span class="ribbon-horizontal"></span>
+
+                </button>
+
+
+                <div class="santa">🎅</div>
+
+            </div>
+
+
+            <button class="outline-button"
+                    id="gift-hint"
+                    type="button">
+
+                แตะที่กล่องของขวัญเพื่อเปิด 🎁
+
+            </button>
+
+        </section>
+
+
+
+        <!-- =====================================
+             หน้า 3 : ซองจดหมาย
+        ====================================== -->
+
+        <section class="scene" id="scene-letter">
+
+            <header class="heading">
+
+                <p class="subtitle">
+                    ✦ A LITTLE MESSAGE ✦
+                </p>
+
+                <h1>
+                    มีข้อความพิเศษฝากถึงคุณ...
+                </h1>
+
+            </header>
+
+
+            <button class="envelope"
+                    id="open-letter"
+                    type="button"
+                    aria-label="เปิดจดหมาย">
+
+                <span class="envelope-back"></span>
+
+                <span class="envelope-flap"></span>
+
+
+                <span class="letter-paper">
+
+                    <span class="holly">🌿</span>
+
+                    <span class="letter-name">
+                        ถึงคุณณัฐวัฒน์
+                    </span>
+
+                    <span class="gold-stars">
+                        ✦ ✦ ✦
+                    </span>
+
+                </span>
+
+
+                <span class="envelope-front"></span>
+
+                <span class="stamp">🎄</span>
+
+                <span class="envelope-text">
+                    To.Kim
+                </span>
+
+            </button>
+
+
+            <button class="outline-button"
+                    id="letter-hint"
+                    type="button">
+
+                แตะเพื่ออ่านข้อความข้างใน ♡
+
+            </button>
+
+        </section>
+
+
+
+        <!-- =====================================
+             หน้า 4 : ข้อความอวยพร
+        ====================================== -->
+
+        <section class="scene" id="scene-message">
+
+            <p class="subtitle">
+                ✦ ESPECIALLY FOR YOU ✦
+            </p>
+
+
+            <div class="message-card">
+
+                <div class="message-decoration">
+                    🎄 ✨ 🎁
+                </div>
+
+                <p class="message-date">
+                    25 December 2026
+                </p>
+
+                <h1 class="merry-title">
+                    Merry Christmas 🎄
+                </h1>
+
+                <h2 id="message-recipient">
+                    ถึงคุณณัฐวัฒน์
+                </h2>
+
+                <div class="message-divider">
+                    ✦ ───── ✦
+                </div>
+
+                <!-- ข้อความจาก script.js เดิม -->
+
+                <p id="greeting-message"></p>
+
+                <div class="message-heart">
+                    ♡
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 ปุ่มเปิดหน้าดอกทานตะวัน
+                 เพิ่มใหม่ตรงนี้
+            ================================== -->
+
+            <button id="open-sunflower-btn"
+                    type="button">
+
+                ยังมีของขวัญอีกชิ้นนะ 🌻
+
+            </button>
+
+
+
+            <!-- ปุ่มเริ่มต้นใหม่ของเดิม -->
+
+            <button class="outline-button"
+                    id="restart-btn"
+                    type="button">
+
+                เปิดของขวัญอีกครั้ง ↻
+
+            </button>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================
+         หน้า 5 : รับดอกทานตะวัน 3D
+    ====================================== -->
+
+    <section id="sunflower-scene">
+
+
+        <!-- หัวข้อหน้าดอกไม้ -->
+
+        <div class="sunflower-header">
+
+            <p class="flower-subtitle">
+                ✦ A LITTLE SUNSHINE FOR YOU ✦
+            </p>
+
+
+            <h1 id="flower-title">
+                มีดอกไม้มาให้คุณด้วยนะ 🌻
+            </h1>
+
+
+            <p id="flower-description">
+                แตะดอกทานตะวันให้ครบทุกดอก
+            </p>
+
+
+            <!-- ตัวนับจำนวนดอกไม้ -->
+
+            <div id="flower-counter"
+                 aria-live="polite">
+
+                0 / 9
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================
+             พื้นที่แสดงโมเดล Three.js
+        ================================== -->
+
+        <div id="sunflower-canvas"></div>
+
+
+
+        <!-- =================================
+             ส่วนควบคุมด้านล่าง
+        ================================== -->
+
+        <div class="flower-footer">
+
+            <p id="flower-hint">
+                แตะดอกไม้เพื่อเก็บสะสม
+            </p>
+
+
+            <!-- ปุ่มเริ่มเก็บดอกไม้ใหม่ -->
+
+            <button id="flower-restart"
+                    type="button">
+
+                รับดอกไม้อีกครั้ง ↻
+
+            </button>
+
+
+            <!-- ปุ่มกลับไปอ่านข้อความ -->
+
+            <button id="flower-back"
+                    type="button">
+
+                กลับไปอ่านข้อความ
+
+            </button>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =====================================
+         พื้นหิมะด้านล่าง
+    ====================================== -->
+
+    <div class="snow-ground" aria-hidden="true"></div>
+
+
+
+    <!-- =====================================
+         เรียกใช้งาน JavaScript
+    ====================================== -->
+
+    <!-- ระบบคริสต์มาสเดิม -->
+
+    <script src="script.js"></script>
+
+
+    <!-- ระบบดอกทานตะวัน 3D -->
+
+    <script type="module" src="./sunflower.js"></script>
+
+
+</body>
+
+</html>
